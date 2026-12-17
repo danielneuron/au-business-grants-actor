@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:15:44.163Z",
+  "generatedAt": "2026-12-17T02:32:13.500Z",
   "source": "https://business.gov.au/grants-and-programs",
   "totalGrants": 369,
   "countsByStatus": {
@@ -10011,56 +10011,6 @@
       "lastUpdated": "14 August 2025"
     },
     {
-      "id": "52BEE360FB96404D8EFBE8AB1AEAA034",
-      "slug": "group-training-organisation-wage-subsidy-wa",
-      "title": "Group Training Organisation Wage Subsidy WA",
-      "status": "Open",
-      "jurisdiction": "Western Australia",
-      "states": [
-        "Western Australia"
-      ],
-      "supportType": "Subsidies and rebates",
-      "objectives": [
-        "Employing"
-      ],
-      "industries": [
-        "Construction"
-      ],
-      "businessTypes": [
-        "Company",
-        "Not for profit",
-        "Partnership",
-        "Sole trader",
-        "Trust"
-      ],
-      "businessStages": [
-        "Between 2 and 5 years",
-        "Less than 2 years",
-        "More than 5 years"
-      ],
-      "indigenousOnly": false,
-      "fundingSummary": "Access to apprentices and trainees.",
-      "minFundingAud": null,
-      "maxFundingAud": null,
-      "whoCanApplySummary": "Western Australian SMEs in the building and construction sector.",
-      "overviewText": "",
-      "eligibilityCriteria": [],
-      "shortDescription": "This program supports WA small to medium enterprises (SMEs) to employ apprentices and trainees working in the building and construction sector.",
-      "closingDateIso": null,
-      "daysUntilClose": null,
-      "isOngoing": true,
-      "sourceUrl": "https://business.gov.au/grants-and-programs/group-training-organisation-wage-subsidy-wa",
-      "applyUrl": "https://www.jobsandskills.wa.gov.au/employer-incentives#i-group-training-organisation-wage-subsidy",
-      "contactEmails": [
-        "employerincentive@dtwd.wa.gov.au"
-      ],
-      "contactPhones": [
-        "131954",
-        "13 19 54"
-      ],
-      "lastUpdated": "14 August 2025"
-    },
-    {
       "id": "4247A84DEEB8413DAE3A65AE0B280AAE",
       "slug": "tasmanian-freight-equalisation-scheme",
       "title": "Tasmanian Freight Equalisation Scheme",
@@ -10127,6 +10077,56 @@
         "13 11 58"
       ],
       "lastUpdated": "22 June 2026"
+    },
+    {
+      "id": "52BEE360FB96404D8EFBE8AB1AEAA034",
+      "slug": "group-training-organisation-wage-subsidy-wa",
+      "title": "Group Training Organisation Wage Subsidy WA",
+      "status": "Open",
+      "jurisdiction": "Western Australia",
+      "states": [
+        "Western Australia"
+      ],
+      "supportType": "Subsidies and rebates",
+      "objectives": [
+        "Employing"
+      ],
+      "industries": [
+        "Construction"
+      ],
+      "businessTypes": [
+        "Company",
+        "Not for profit",
+        "Partnership",
+        "Sole trader",
+        "Trust"
+      ],
+      "businessStages": [
+        "Between 2 and 5 years",
+        "Less than 2 years",
+        "More than 5 years"
+      ],
+      "indigenousOnly": false,
+      "fundingSummary": "Access to apprentices and trainees.",
+      "minFundingAud": null,
+      "maxFundingAud": null,
+      "whoCanApplySummary": "Western Australian SMEs in the building and construction sector.",
+      "overviewText": "",
+      "eligibilityCriteria": [],
+      "shortDescription": "This program supports WA small to medium enterprises (SMEs) to employ apprentices and trainees working in the building and construction sector.",
+      "closingDateIso": null,
+      "daysUntilClose": null,
+      "isOngoing": true,
+      "sourceUrl": "https://business.gov.au/grants-and-programs/group-training-organisation-wage-subsidy-wa",
+      "applyUrl": "https://www.jobsandskills.wa.gov.au/employer-incentives#i-group-training-organisation-wage-subsidy",
+      "contactEmails": [
+        "employerincentive@dtwd.wa.gov.au"
+      ],
+      "contactPhones": [
+        "131954",
+        "13 19 54"
+      ],
+      "lastUpdated": "14 August 2025"
     },
     {
       "id": "EAB6224D04924AE7BBCDCCB4B390ECB4",
@@ -19414,6 +19414,55 @@
       "lastUpdated": null
     },
     {
+      "id": "21F0DF7E46D846F180C2B0B740142BFE",
+      "slug": "tourism-business-capability-subsidy-qld",
+      "title": "Tourism Business Capability Subsidy QLD",
+      "status": "Closed",
+      "jurisdiction": "Queensland",
+      "states": [
+        "Queensland"
+      ],
+      "supportType": "Subsidies and rebates",
+      "objectives": [
+        "Training and learning new skills"
+      ],
+      "industries": [
+        "Accommodation and food services",
+        "Administrative and support services",
+        "Arts and recreation services",
+        "Rental, hiring and real estate services",
+        "Transport, postal and warehousing"
+      ],
+      "businessTypes": [
+        "Company",
+        "Not for profit",
+        "Partnership",
+        "Sole trader",
+        "Trust"
+      ],
+      "businessStages": [
+        "Between 2 and 5 years",
+        "Less than 2 years",
+        "More than 5 years"
+      ],
+      "indigenousOnly": false,
+      "fundingSummary": "A subsidy of up to $2,000.",
+      "minFundingAud": null,
+      "maxFundingAud": 2000,
+      "whoCanApplySummary": "Eligible sole traders, micro, small and medium-sized tourism and event businesses in Queensland.",
+      "overviewText": "",
+      "eligibilityCriteria": [],
+      "shortDescription": "This program provides QLD tourism and event businesses with subsidies to access training and accreditation programs.",
+      "closingDateIso": "2026-09-30",
+      "daysUntilClose": -78,
+      "isOngoing": false,
+      "sourceUrl": "https://business.gov.au/grants-and-programs/tourism-business-capability-subsidy-qld",
+      "applyUrl": null,
+      "contactEmails": [],
+      "contactPhones": [],
+      "lastUpdated": null
+    },
+    {
       "id": "540705FFA5B049609B38B2DF440D8699",
       "slug": "business-growth-programs-nt",
       "title": "Business Growth Program NT",
@@ -19472,55 +19521,6 @@
       "daysUntilClose": -78,
       "isOngoing": false,
       "sourceUrl": "https://business.gov.au/grants-and-programs/business-growth-programs-nt",
-      "applyUrl": null,
-      "contactEmails": [],
-      "contactPhones": [],
-      "lastUpdated": null
-    },
-    {
-      "id": "21F0DF7E46D846F180C2B0B740142BFE",
-      "slug": "tourism-business-capability-subsidy-qld",
-      "title": "Tourism Business Capability Subsidy QLD",
-      "status": "Closed",
-      "jurisdiction": "Queensland",
-      "states": [
-        "Queensland"
-      ],
-      "supportType": "Subsidies and rebates",
-      "objectives": [
-        "Training and learning new skills"
-      ],
-      "industries": [
-        "Accommodation and food services",
-        "Administrative and support services",
-        "Arts and recreation services",
-        "Rental, hiring and real estate services",
-        "Transport, postal and warehousing"
-      ],
-      "businessTypes": [
-        "Company",
-        "Not for profit",
-        "Partnership",
-        "Sole trader",
-        "Trust"
-      ],
-      "businessStages": [
-        "Between 2 and 5 years",
-        "Less than 2 years",
-        "More than 5 years"
-      ],
-      "indigenousOnly": false,
-      "fundingSummary": "A subsidy of up to $2,000.",
-      "minFundingAud": null,
-      "maxFundingAud": 2000,
-      "whoCanApplySummary": "Eligible sole traders, micro, small and medium-sized tourism and event businesses in Queensland.",
-      "overviewText": "",
-      "eligibilityCriteria": [],
-      "shortDescription": "This program provides QLD tourism and event businesses with subsidies to access training and accreditation programs.",
-      "closingDateIso": "2026-09-30",
-      "daysUntilClose": -78,
-      "isOngoing": false,
-      "sourceUrl": "https://business.gov.au/grants-and-programs/tourism-business-capability-subsidy-qld",
       "applyUrl": null,
       "contactEmails": [],
       "contactPhones": [],
@@ -20917,6 +20917,52 @@
       "lastUpdated": null
     },
     {
+      "id": "AE17A83DC9E6430D81839045AF8F8DFC",
+      "slug": "heritage-sponsorship-program-wa",
+      "title": "Heritage Sponsorship Program WA",
+      "status": "Closed",
+      "jurisdiction": "Western Australia",
+      "states": [
+        "Western Australia"
+      ],
+      "supportType": "Sponsorship",
+      "objectives": [
+        "Community or cultural heritage projects",
+        "Organising an event"
+      ],
+      "industries": [
+        "Arts and recreation services"
+      ],
+      "businessTypes": [
+        "Company",
+        "Not for profit",
+        "Partnership",
+        "Sole trader",
+        "Trust"
+      ],
+      "businessStages": [
+        "Between 2 and 5 years",
+        "Less than 2 years",
+        "More than 5 years"
+      ],
+      "indigenousOnly": false,
+      "fundingSummary": "Funding and sponsorship.",
+      "minFundingAud": null,
+      "maxFundingAud": null,
+      "whoCanApplySummary": "Heritage organisations.",
+      "overviewText": "",
+      "eligibilityCriteria": [],
+      "shortDescription": "This program provides partnerships and funding to event and activity organisers in return for assisting with the delivery of one or more of the Heritage Council's key strategic outcomes.",
+      "closingDateIso": null,
+      "daysUntilClose": null,
+      "isOngoing": true,
+      "sourceUrl": "https://business.gov.au/grants-and-programs/heritage-sponsorship-program-wa",
+      "applyUrl": null,
+      "contactEmails": [],
+      "contactPhones": [],
+      "lastUpdated": null
+    },
+    {
       "id": "F782FFB9D7F04CF59071AFDAFE70ED76",
       "slug": "home-and-business-battery-scheme-nt",
       "title": "Home and Business Battery Scheme NT",
@@ -20976,52 +21022,6 @@
       "daysUntilClose": null,
       "isOngoing": true,
       "sourceUrl": "https://business.gov.au/grants-and-programs/home-and-business-battery-scheme-nt",
-      "applyUrl": null,
-      "contactEmails": [],
-      "contactPhones": [],
-      "lastUpdated": null
-    },
-    {
-      "id": "AE17A83DC9E6430D81839045AF8F8DFC",
-      "slug": "heritage-sponsorship-program-wa",
-      "title": "Heritage Sponsorship Program WA",
-      "status": "Closed",
-      "jurisdiction": "Western Australia",
-      "states": [
-        "Western Australia"
-      ],
-      "supportType": "Sponsorship",
-      "objectives": [
-        "Community or cultural heritage projects",
-        "Organising an event"
-      ],
-      "industries": [
-        "Arts and recreation services"
-      ],
-      "businessTypes": [
-        "Company",
-        "Not for profit",
-        "Partnership",
-        "Sole trader",
-        "Trust"
-      ],
-      "businessStages": [
-        "Between 2 and 5 years",
-        "Less than 2 years",
-        "More than 5 years"
-      ],
-      "indigenousOnly": false,
-      "fundingSummary": "Funding and sponsorship.",
-      "minFundingAud": null,
-      "maxFundingAud": null,
-      "whoCanApplySummary": "Heritage organisations.",
-      "overviewText": "",
-      "eligibilityCriteria": [],
-      "shortDescription": "This program provides partnerships and funding to event and activity organisers in return for assisting with the delivery of one or more of the Heritage Council's key strategic outcomes.",
-      "closingDateIso": null,
-      "daysUntilClose": null,
-      "isOngoing": true,
-      "sourceUrl": "https://business.gov.au/grants-and-programs/heritage-sponsorship-program-wa",
       "applyUrl": null,
       "contactEmails": [],
       "contactPhones": [],

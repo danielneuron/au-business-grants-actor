@@ -1,0 +1,22 @@
+{
+  "pricingInfos": [
+    {
+      "eventName": "actor-start",
+      "title": "Actor Run Start",
+      "description": "Charged once when an Actor run starts.",
+      "priceUsd": 0.005
+    },
+    {
+      "eventName": "grant-record",
+      "title": "Grant Record Returned",
+      "description": "Charged per unique Australian grant or rebate record pushed to the dataset.",
+      "priceUsd": 0.005
+    },
+    {
+      "eventName": "grant-detail-enriched",
+      "title": "Grant Page Detail Enrichment",
+      "description": "Charged per grant page fetched when enrichDetails=true to extract direct external Apply URL and agency contacts.",
+      "priceUsd": 0.01
+    }
+  ]
+}

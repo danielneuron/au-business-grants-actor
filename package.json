@@ -1,0 +1,32 @@
+{
+  "name": "au-business-grants-actor",
+  "version": "1.0.0",
+  "description": "Australian Business Grants & Rebates Intelligence Actor (Federal + All States/Territories from business.gov.au) with Apify Pay-Per-Event & MCP support.",
+  "type": "module",
+  "main": "dist/src/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/main.js",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "export-snapshot": "npm run build && node dist/src/cli.js"
+  },
+  "keywords": [
+    "australia",
+    "business-grants",
+    "rebates",
+    "apify-actor",
+    "mcp",
+    "sme",
+    "funding"
+  ],
+  "author": "danielneuron",
+  "license": "MIT",
+  "dependencies": {
+    "apify": "^3.4.0",
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "au-business-grants-actor",
+  "title": "Australian Business Grants & Rebates Scraper (Federal & All States)",
+  "description": "Extract live Open, Coming Soon, and Closed Australian business grants, rebates, subsidies, loans, and tax benefits across Federal, NSW, VIC, QLD, WA, SA, TAS, ACT, and NT from business.gov.au. HTTP-first, fast, MCP-ready.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "ts-empty"
+  },
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "pricing": "./pay_per_event.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}

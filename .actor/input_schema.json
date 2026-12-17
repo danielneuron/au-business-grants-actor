@@ -1,0 +1,196 @@
+{
+  "title": "Australian Business Grants & Rebates Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "query": {
+      "title": "Search Keywords",
+      "type": "string",
+      "description": "Optional full-text query (e.g. 'manufacturing', 'AI', 'solar', 'export', 'cyber'). Leave empty to return all matching grants.",
+      "editor": "textfield",
+      "default": ""
+    },
+    "statuses": {
+      "title": "Grant Statuses",
+      "type": "array",
+      "description": "Filter by grant application status.",
+      "editor": "select",
+      "default": ["Open", "Coming soon"],
+      "items": {
+        "type": "string",
+        "enum": ["Open", "Coming soon", "Closed"]
+      }
+    },
+    "states": {
+      "title": "Australian States & Territories",
+      "type": "array",
+      "description": "Restrict to specific jurisdictions. Leave empty for all Australian states and territories.",
+      "editor": "select",
+      "default": [],
+      "items": {
+        "type": "string",
+        "enum": [
+          "New South Wales",
+          "Victoria",
+          "Queensland",
+          "Western Australia",
+          "South Australia",
+          "Tasmania",
+          "Australian Capital Territory",
+          "Northern Territory",
+          "Other Australian territory"
+        ]
+      }
+    },
+    "supportTypes": {
+      "title": "Support Types",
+      "type": "array",
+      "description": "Filter by form of financial or advisory support.",
+      "editor": "select",
+      "default": [],
+      "items": {
+        "type": "string",
+        "enum": [
+          "Funding",
+          "Subsidies and rebates",
+          "Tax benefits",
+          "Loan",
+          "Advice and mentoring",
+          "Sponsorship"
+        ]
+      }
+    },
+    "businessTypes": {
+      "title": "Eligible Entity Types",
+      "type": "array",
+      "description": "Filter by business legal structure.",
+      "editor": "select",
+      "default": [],
+      "items": {
+        "type": "string",
+        "enum": [
+          "Company",
+          "Sole trader",
+          "Partnership",
+          "Trust",
+          "Not for profit"
+        ]
+      }
+    },
+    "businessStages": {
+      "title": "Business Trading Age",
+      "type": "array",
+      "description": "Filter by years trading.",
+      "editor": "select",
+      "default": [],
+      "items": {
+        "type": "string",
+        "enum": [
+          "Less than 2 years",
+          "Between 2 and 5 years",
+          "More than 5 years"
+        ]
+      }
+    },
+    "objectives": {
+      "title": "Project Objectives",
+      "type": "array",
+      "description": "Filter by funding objective.",
+      "editor": "select",
+      "default": [],
+      "items": {
+        "type": "string",
+        "enum": [
+          "Artificial intelligence (AI)",
+          "Building improvements",
+          "Community or cultural heritage projects",
+          "Conduct research and development",
+          "Employing",
+          "Environmental management",
+          "Equipment, vehicles or tools",
+          "Fuel security and supply chains",
+          "Importing or exporting",
+          "Manufacturing",
+          "Natural disasters or emergencies",
+          "Online and digital",
+          "Operational costs",
+          "Organising an event",
+          "Promoting your business",
+          "Selling to government",
+          "Support for women in business",
+          "Training and learning new skills"
+        ]
+      }
+    },
+    "industries": {
+      "title": "Industries (ANZSIC)",
+      "type": "array",
+      "description": "Filter by eligible industry sectors.",
+      "editor": "select",
+      "default": [],
+      "items": {
+        "type": "string",
+        "enum": [
+          "Accommodation and food services",
+          "Administrative and support services",
+          "Agriculture, forestry and fishing",
+          "Arts and recreation services",
+          "Construction",
+          "Defence",
+          "Education and training",
+          "Electricity, gas, water and waste services",
+          "Financial and insurance services",
+          "Health care and social assistance",
+          "Information media and telecommunications",
+          "Manufacturing",
+          "Mining",
+          "Other services",
+          "Professional, scientific and technical services",
+          "Public administration and safety",
+          "Rental, hiring and real estate services",
+          "Retail trade",
+          "Transport, postal and warehousing",
+          "Wholesale trade"
+        ]
+      }
+    },
+    "indigenousOnly": {
+      "title": "Indigenous Business Programs Only",
+      "type": "boolean",
+      "description": "If checked, only returns programs specifically targeted to Indigenous businesses.",
+      "default": false
+    },
+    "minFundingAud": {
+      "title": "Minimum Max-Funding (AUD)",
+      "type": "integer",
+      "description": "Only return grants where parsed maximum funding is at least this AUD amount.",
+      "minimum": 0
+    },
+    "maxFundingAud": {
+      "title": "Maximum Min-Funding (AUD)",
+      "type": "integer",
+      "description": "Only return grants where parsed minimum funding does not exceed this AUD amount.",
+      "minimum": 0
+    },
+    "closingWithinDays": {
+      "title": "Closing Within Days",
+      "type": "integer",
+      "description": "Only return non-ongoing grants closing within the next N days (e.g. 30).",
+      "minimum": 1
+    },
+    "enrichDetails": {
+      "title": "Enrich Official Apply URL & Agency Contacts",
+      "type": "boolean",
+      "description": "Fetches each matching business.gov.au grant page to extract the direct external Apply URL, contact email(s), phone(s), and last updated date.",
+      "default": false
+    },
+    "maxResults": {
+      "title": "Max Results",
+      "type": "integer",
+      "description": "Maximum number of unique grant records to return.",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 1000
+    }
+  }
+}

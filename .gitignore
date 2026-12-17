@@ -1,0 +1,9 @@
+node_modules/
+storage/
+dist/
+*.zip
+*.xlsx
+release-assets/
+.DS_Store
+.env
+apify_storage/

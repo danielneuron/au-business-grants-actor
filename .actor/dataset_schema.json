@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Australian Business Grants Overview",
+      "transformation": {
+        "fields": [
+          "title",
+          "status",
+          "jurisdiction",
+          "supportType",
+          "fundingSummary",
+          "maxFundingAud",
+          "closingDateIso",
+          "daysUntilClose",
+          "sourceUrl",
+          "applyUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "title": { "label": "Grant / Program", "format": "text" },
+          "status": { "label": "Status", "format": "text" },
+          "jurisdiction": { "label": "Jurisdiction", "format": "text" },
+          "supportType": { "label": "Support Type", "format": "text" },
+          "fundingSummary": { "label": "What You Get", "format": "text" },
+          "maxFundingAud": { "label": "Max AUD", "format": "number" },
+          "closingDateIso": { "label": "Closing Date", "format": "text" },
+          "daysUntilClose": { "label": "Days Left", "format": "number" },
+          "sourceUrl": { "label": "Official Guide", "format": "link" },
+          "applyUrl": { "label": "Apply Link", "format": "link" }
+        }
+      }
+    }
+  }
+}

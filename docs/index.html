@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Australian Business Grants &amp; Rebates Matcher (2026–27) — Federal &amp; All States</title>
+  <meta name="description" content="Free live searchable matcher for 280+ open Australian Federal, State, and Territory business grants, rebates, subsidies, loans, and tax incentives. Updated daily from business.gov.au." />
+  <meta property="og:title" content="Australian Business Grants &amp; Rebates Matcher (2026–27)" />
+  <meta property="og:description" content="Filter open Federal, NSW, VIC, QLD, WA, SA, TAS, ACT &amp; NT business grants by entity type, funding objective, and closing countdown." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#results-region">Skip to matching grants</a>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <span class="pill-live" id="last-updated-pill">Live Federal + State Snapshot</span>
+        <nav class="top-links" aria-label="Quick resources">
+          <a href="#automation-rails">Excel Pro Pack ($29)</a>
+          <a href="#automation-rails">Apify API &amp; MCP</a>
+          <a href="https://github.com/danielneuron/au-business-grants-actor" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+      <h1>Australian Business Grants &amp; Rebates Matcher</h1>
+      <p class="hero-subtitle">
+        Search live Federal, State &amp; Territory grants, subsidies, rebates, R&amp;D incentives, and business loans synced daily from <code>business.gov.au</code> — with direct apply links and closing countdowns.
+      </p>
+
+      <dl class="stats-grid" aria-label="Live grant pool summary">
+        <div class="stat-card">
+          <dt>Open Now</dt>
+          <dd id="stat-open">—</dd>
+        </div>
+        <div class="stat-card">
+          <dt>Closing &le; 30 Days</dt>
+          <dd id="stat-closing">—</dd>
+        </div>
+        <div class="stat-card">
+          <dt>National Programs</dt>
+          <dd id="stat-national">—</dd>
+        </div>
+        <div class="stat-card">
+          <dt>Total Tracked</dt>
+          <dd id="stat-total">—</dd>
+        </div>
+      </dl>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="filters-panel" aria-labelledby="filter-heading">
+      <h2 id="filter-heading" class="section-heading">Find Grants Eligible for Your Business</h2>
+      <search>
+        <form id="grants-filter-form" action="#" method="GET" class="filter-form">
+          <div class="field field-search">
+            <label for="filter-query">Keyword (industry, equipment, AI, solar, export…)</label>
+            <input
+              type="search"
+              id="filter-query"
+              name="q"
+              placeholder="e.g. manufacturing, AI, solar, training, NSW"
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="none"
+              spellcheck="false"
+            />
+          </div>
+
+          <div class="field">
+            <label for="filter-state">State / Territory</label>
+            <select id="filter-state" name="state">
+              <option value="">All Australia (National + States)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="filter-status">Status</label>
+            <select id="filter-status" name="status">
+              <option value="Open" selected>Open Now</option>
+              <option value="OpenAndComing">Open + Coming Soon</option>
+              <option value="All">All (incl. Closed Archive)</option>
+              <option value="Coming soon">Coming Soon Only</option>
+              <option value="Closed">Closed Archive Only</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="filter-support">Support Type</label>
+            <select id="filter-support" name="support">
+              <option value="">All Support Types</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="filter-entity">Entity Type</label>
+            <select id="filter-entity" name="entity">
+              <option value="">Any Entity Structure</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="filter-objective">Objective</label>
+            <select id="filter-objective" name="objective">
+              <option value="">All Business Objectives</option>
+            </select>
+          </div>
+
+          <div class="field-actions">
+            <label class="switch-label" for="filter-urgent">
+              <input type="checkbox" id="filter-urgent" name="urgent" switch />
+              <span>Closing within 30 days only</span>
+            </label>
+
+            <div class="button-row">
+              <button type="submit" class="btn btn-primary">Apply Filters</button>
+              <button type="button" id="reset-filters-btn" class="btn btn-ghost">Reset</button>
+            </div>
+          </div>
+        </form>
+      </search>
+    </section>
+
+    <section id="automation-rails" class="conversion-grid" aria-label="Pro tools and API automation">
+      <article class="promo-card promo-highlight">
+        <span class="promo-badge">Instant Download • $29 USD</span>
+        <h2>Pro Excel Workbook + Application Tracker</h2>
+        <p>
+          Get the formula-driven 4-sheet <strong>2026–27 AU Grants &amp; Rebates Excel Pack</strong> (<code>.xlsx</code> + Google Sheets ready + full CSV &amp; JSON) with live <code>TODAY()</code> countdowns, clickable Apply Portal links, agency emails, and a weighted Pipeline Tracker.
+        </p>
+        <a
+          id="polar-pro-cta"
+          class="btn btn-accent"
+          href="https://polar.sh/danielneuron"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Get Pro Excel Pack ($29)</a>
+      </article>
+
+      <article class="promo-card">
+        <span class="promo-badge">Developers &amp; AI Agents</span>
+        <h2>Apify Pay-Per-Event API &amp; MCP Feed</h2>
+        <p>
+          Pipe live Australian grants straight into <strong>Claude, Cursor, n8n, Make, or Zapier</strong> via Apify Store &amp; Model Context Protocol (<code>mcp.apify.com</code>) from $0.005/record.
+        </p>
+        <a
+          id="apify-cta"
+          class="btn btn-secondary"
+          href="https://github.com/danielneuron/au-business-grants-actor"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Run Actor / API Setup</a>
+      </article>
+
+      <article class="promo-card">
+        <span class="promo-badge">Async Setup • $199 USD</span>
+        <h2>Done-For-You Grant Alert Pipeline</h2>
+        <p>
+          Need a custom weekly Slack/Email/Xero radar filtered to your ABN, ANZSIC industry, and state? Fixed-price async handover via n8n/Make or Apify schedule — zero calls needed.
+        </p>
+        <a
+          id="polar-dfy-cta"
+          class="btn btn-secondary"
+          href="https://polar.sh/danielneuron"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Order Async Setup ($199)</a>
+      </article>
+    </section>
+
+    <section id="results-region" class="results-section" aria-labelledby="results-heading">
+      <div class="results-header">
+        <h2 id="results-heading" class="section-heading">Matching Grants</h2>
+        <p id="results-count" class="results-count" role="status" aria-live="polite">Loading live dataset…</p>
+      </div>
+      <div id="grants-list" class="grants-grid"></div>
+      <div id="pagination-wrap" class="pagination-wrap">
+        <button type="button" id="load-more-btn" class="btn btn-secondary" hidden>Load 30 More Grants</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        Data sourced from public Australian Government records on <a href="https://business.gov.au/grants-and-programs" target="_blank" rel="noopener noreferrer">business.gov.au</a>. Verify final eligibility on the administering agency portal before applying.
+      </p>
+      <p>
+        Built by <a href="https://github.com/danielneuron" target="_blank" rel="noopener noreferrer">danielneuron</a> • <a href="https://github.com/danielneuron/au-business-grants-actor" target="_blank" rel="noopener noreferrer">Open-Source Extractor</a>
+      </p>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
